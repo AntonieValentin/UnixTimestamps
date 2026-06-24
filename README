@@ -1,8 +1,0 @@
-task1-6:
-Am folosit diversi algoritmi pentru a calcula:timestamp,data stiind timestamp etc, tinand cont de anii bisecti, cate secunde sunt intr-o ora, intr-un minut, intr-o zi, de cate zile are fiecare luna (tinand cont de anii bisecti)
-task7:
-am folosit "si logic" (&) pentru a lua primii 5 biti, urmatorii 4...Apoi, am sortat, folosind algoritmul clasic, apeland o functie suplimentara de swap
-task8:
-am folosit 2 variabile-indici:i si j, una dintre ele "resetandu-se" dupa fiecare unsigned int (32 biti), iar cealalta dupa fiecare data (15 biti)
-task9:
-pentru fiecare data, am luat inceputul de interval si durata minima ceruta.Mai apoi, am parcurs, toate datele pentru a vedea care persoane au liber in data respectiva
